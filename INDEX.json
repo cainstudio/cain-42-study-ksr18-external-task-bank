@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "seal": "OMEGA-000001628",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T04:48:51Z",
+  "sealed_merkle_root": "a1d6e33bbac828de7d6848d280efe856cdc48bb7320b09c0eac9371aa99735da",
+  "root_matches": true,
+  "study_verdict": "SUPPORTED"
+ }
+]
